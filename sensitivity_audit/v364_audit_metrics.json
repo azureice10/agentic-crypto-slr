@@ -1,0 +1,194 @@
+{
+  "release": "3.6.4",
+  "baseline_release": "3.6.3",
+  "baseline_commit": "95814986824ad0bddcb887c04e16a787cabe5c13",
+  "eligibility_cutoff_utc": "2026-10-15T23:59:59Z",
+  "task1_priority_audit": {
+    "n_total": 25,
+    "irr_pre_adjudication": {
+      "cutoff_matches": 25,
+      "cutoff_pct": 100.0,
+      "cutoff_kappa": 1.0,
+      "binary_eligibility_matches": 22,
+      "binary_eligibility_pct": 88.0,
+      "binary_eligibility_kappa": 0.7458,
+      "multiclass_decision_matches": 21,
+      "multiclass_decision_pct": 84.0,
+      "multiclass_decision_kappa": 0.7059,
+      "stream_4class_matches": 19,
+      "stream_4class_pct": 76.0,
+      "stream_4class_kappa": 0.6718
+    },
+    "adjudicated_totals": {
+      "decisions": {
+        "ELIGIBLE_INCLUDED": 15,
+        "DATE_POST_CUTOFF": 6,
+        "EXCLUDED_FULLTEXT": 3,
+        "CONTEXT_ONLY": 1
+      },
+      "eligible_streams": {
+        "M": 7,
+        "A": 6,
+        "M_AND_A": 2
+      },
+      "by_source_db": {
+        "ACM_DL": {
+          "n": 9,
+          "decisions": {
+            "DATE_POST_CUTOFF": 6,
+            "ELIGIBLE_INCLUDED": 3
+          },
+          "eligible_streams": {
+            "A": 2,
+            "M": 1
+          }
+        },
+        "arXiv": {
+          "n": 16,
+          "decisions": {
+            "ELIGIBLE_INCLUDED": 12,
+            "EXCLUDED_FULLTEXT": 3,
+            "CONTEXT_ONLY": 1
+          },
+          "eligible_streams": {
+            "M": 6,
+            "A": 4,
+            "M_AND_A": 2
+          }
+        }
+      }
+    }
+  },
+  "task2_random_sample_audit": {
+    "n_sample": 200,
+    "seed": 20261126,
+    "arxiv_rejected_pool_N": 3365,
+    "irr_pre_adjudication": {
+      "stageA_matches": 174,
+      "stageA_pct": 87.0,
+      "stageA_kappa": 0.7489,
+      "binary_missed_matches": 172,
+      "binary_missed_pct": 86.0,
+      "binary_missed_kappa": 0.6682,
+      "stream_4class_matches": 169,
+      "stream_4class_pct": 84.5,
+      "stream_4class_kappa": 0.6387,
+      "stream_M_binary_matches": 199,
+      "stream_M_binary_pct": 99.5
+    },
+    "adjudicated_totals": {
+      "YES_MISSED_NET": 46,
+      "YES_ELIGIBLE_BUT_IN_CORPUS": 1,
+      "NO": 153,
+      "stream_M_net_missed": 2,
+      "stream_A_net_missed": 44,
+      "resolution_rules": {
+        "AGREE_FULL_ADOPT": 159,
+        "ADOPT_R1_STRICT_STAGE2_PRECEDENT": 15,
+        "ADOPT_R2_FULLTEXT_EXCLUSION": 9,
+        "ADOPT_R1_NON_ADVERSARIAL": 7,
+        "ADOPT_R2_STRICT_IC1_LIVE_AGENT": 2,
+        "ADOPT_R1_OFFENSIVE_EC2": 2,
+        "ADOPT_R1_STREAM_M_BOUNDARY": 2,
+        "ADOPT_R1_DIRECT_MISUSE_NOT_BOUNDARY": 1,
+        "ADOPT_R1_STRICT_IC2M_NO_CRYPTO": 1,
+        "ADOPT_R1_CORPUS_ENUM": 1,
+        "ADOPT_R1_WILD_IPI_SCOPE": 1
+      },
+      "missed_stream_M_records": [
+        {
+          "Sample_Draw_Order": 92,
+          "arxiv_id_base": 2608.28542,
+          "Pinned_Version_Pre_Oct15": "2608.28542v1",
+          "Title": "Offline-Verifiable Accountability for Cross-Organization Agent Messaging: A Preserved Evidence-Bundle Approach"
+        },
+        {
+          "Sample_Draw_Order": 149,
+          "arxiv_id_base": 2610.00349,
+          "Pinned_Version_Pre_Oct15": "2610.00349v1",
+          "Title": "Fault-Tolerant Budget Conservation in Distributed Multi-Agent Delegation"
+        }
+      ]
+    },
+    "rates_and_95pct_wilson_ci": {
+      "overall_net_missed": {
+        "rate_pct": 23.0,
+        "ci_low_pct": 17.71,
+        "ci_high_pct": 29.31,
+        "projected_N_est": 774,
+        "projected_N_low": 596,
+        "projected_N_high": 986
+      },
+      "stream_M_net_missed": {
+        "rate_pct": 1.0,
+        "ci_low_pct": 0.27,
+        "ci_high_pct": 3.57,
+        "projected_N_est": 34,
+        "projected_N_low": 9,
+        "projected_N_high": 120
+      },
+      "stream_A_net_missed": {
+        "rate_pct": 22.0,
+        "ci_low_pct": 16.82,
+        "ci_high_pct": 28.24,
+        "projected_N_est": 740,
+        "projected_N_low": 566,
+        "projected_N_high": 950
+      }
+    }
+  },
+  "latency_v364_reference": {
+    "reclassification": "R12-E06-MET-007 (MAGIQ, CLM-0336, 20.33 ms): L2 -> L3; removed from pooled PQC primitive-family median",
+    "ready_observations_total": 362,
+    "levels": [
+      {
+        "level": "L1",
+        "rows": 78,
+        "reports": 33,
+        "row_median_ms": 1.7645,
+        "report_median_ms": 4.3,
+        "mean_point_rows": 75,
+        "mean_point_median_ms": 1.82,
+        "excl_timers_rows": 78,
+        "excl_timers_reports": 33,
+        "excl_timers_median_ms": 1.7645
+      },
+      {
+        "level": "L2",
+        "rows": 50,
+        "reports": 31,
+        "row_median_ms": 10.35,
+        "report_median_ms": 9.9,
+        "mean_point_rows": 42,
+        "mean_point_median_ms": 13.55,
+        "excl_timers_rows": 50,
+        "excl_timers_reports": 31,
+        "excl_timers_median_ms": 10.35
+      },
+      {
+        "level": "L3",
+        "rows": 41,
+        "reports": 18,
+        "row_median_ms": 173.86,
+        "report_median_ms": 98.9,
+        "mean_point_rows": 40,
+        "mean_point_median_ms": 136.93,
+        "excl_timers_rows": 39,
+        "excl_timers_reports": 18,
+        "excl_timers_median_ms": 351.9
+      },
+      {
+        "level": "L4",
+        "rows": 193,
+        "reports": 96,
+        "row_median_ms": 1700.0,
+        "report_median_ms": 432.655,
+        "mean_point_rows": 180,
+        "mean_point_median_ms": 2035.0,
+        "excl_timers_rows": 192,
+        "excl_timers_reports": 95,
+        "excl_timers_median_ms": 1641.4
+      }
+    ]
+  }
+}

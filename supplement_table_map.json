@@ -48,8 +48,12 @@
     "label": "tab:latency"
   },
   {
-    "table": "S13",
+    "table": "S13a",
     "label": "tab:statistic"
+  },
+  {
+    "table": "S13b",
+    "label": "tab:pqc-latency"
   },
   {
     "table": "S14",
@@ -106,5 +110,17 @@
   {
     "table": "S27",
     "label": "tab:release-zones"
+  },
+  {
+    "table": "S28",
+    "label": "tab:fn-sensitivity-summary"
+  },
+  {
+    "table": "S29",
+    "label": "tab:fn-priority-register"
+  },
+  {
+    "table": "S30",
+    "label": "tab:fn-random-adjudication-rules"
   }
 ]

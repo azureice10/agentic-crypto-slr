@@ -1,13 +1,17 @@
 {
-  "revision": "R3",
-  "date": "2026-11-04",
-  "analysis_status": "post hoc descriptive",
+  "release": "3.6.4",
+  "baseline_release": "3.6.3",
+  "date": "2026-11-26",
+  "analysis_status": "v3.6.4 operation-based descriptive analysis",
+  "reclassified_metric_ids": {
+    "R12-E06-MET-007": "L2 -> L3 (MAGIQ A-session cryptographic cost, 20.33 ms)"
+  },
   "canonical_sha256": {
-    "claims.csv": "6dbe5905662acb98c8598621f85743832d135fe55fa65460e520774d09e6e40e",
-    "rq3_latency_crosswalk.csv": "781e4adc987a3654f8a7fe8898c09f9399a6bd9b62715098bc18bb9bae8e9b1c",
-    "rq3_metrics.csv": "8613319bd3ca890beb7f8fc4f7eb444ed3746dbed87f7e65fd259dec16d699e4",
-    "rq4_dependencies.csv": "bfa4d5fa44af1652326d2db536ed1d8c69143fd438825b1fdf41228fbe1f6381",
-    "studies.csv": "dae7aef203d1518a4a2cbc2f8af6344b82afccab47d8215b3aac5dd649bc31c6"
+    "claims.csv": "21218ba5f1e91bc5f3e8cc490515f5ba5db6e72292004568e44622452c2b6058",
+    "rq3_latency_crosswalk.csv": "5039bf15e01bb56de82b2fd2759b07e70b586da11f3661419906c346404ec2dd",
+    "rq3_metrics.csv": "4e3fbdcab11ca1a342d31cb39981825a0fd466b31cafbc16a83c0514e80be8d2",
+    "rq4_dependencies.csv": "38e330a10bb290de31c9a5f35314791b3efbc840ac63daea302ea14eeee64f20",
+    "studies.csv": "c7ebbaf037814e1489986a6d5f25b45023d01f70c20ae836e66a9b7c202b7627"
   },
   "claims_per_report_distribution": {
     "1": 314,
@@ -42,33 +46,36 @@
       "mean_point_rows": 75,
       "mean_point_median_ms": 1.82,
       "excluding_discordant_rows": 78,
+      "excluding_discordant_reports": 33,
       "excluding_discordant_median_ms": 1.7645
     },
     {
       "level": "L2",
-      "rows": 51,
-      "reports": 32,
-      "q1_ms": 2.15,
-      "median_ms": 10.8,
-      "q3_ms": 32.55,
-      "report_median_ms": 11.15,
-      "mean_point_rows": 43,
-      "mean_point_median_ms": 14.2,
-      "excluding_discordant_rows": 51,
-      "excluding_discordant_median_ms": 10.8
+      "rows": 50,
+      "reports": 31,
+      "q1_ms": 1.975,
+      "median_ms": 10.350000000000001,
+      "q3_ms": 34.375,
+      "report_median_ms": 9.9,
+      "mean_point_rows": 42,
+      "mean_point_median_ms": 13.55,
+      "excluding_discordant_rows": 50,
+      "excluding_discordant_reports": 31,
+      "excluding_discordant_median_ms": 10.350000000000001
     },
     {
       "level": "L3",
-      "rows": 40,
-      "reports": 17,
-      "q1_ms": 12.42,
-      "median_ms": 262.88,
-      "q3_ms": 8977.5,
-      "report_median_ms": 100.0,
-      "mean_point_rows": 39,
-      "mean_point_median_ms": 173.86,
-      "excluding_discordant_rows": 38,
-      "excluding_discordant_median_ms": 920.95
+      "rows": 41,
+      "reports": 18,
+      "q1_ms": 14.66,
+      "median_ms": 173.86,
+      "q3_ms": 8970.0,
+      "report_median_ms": 98.9,
+      "mean_point_rows": 40,
+      "mean_point_median_ms": 136.93,
+      "excluding_discordant_rows": 39,
+      "excluding_discordant_reports": 18,
+      "excluding_discordant_median_ms": 351.9
     },
     {
       "level": "L4",
@@ -81,6 +88,7 @@
       "mean_point_rows": 180,
       "mean_point_median_ms": 2035.0,
       "excluding_discordant_rows": 192,
+      "excluding_discordant_reports": 95,
       "excluding_discordant_median_ms": 1641.4
     }
   ],
