@@ -1,26 +1,25 @@
 cff-version: 1.2.0
 message: "If you use this dataset, protocol, sensitivity audit, or reproducibility code, please cite this supplementary package and the companion JAIR manuscript."
+type: dataset
 title: "Supplementary Dataset and Reproducibility Package for: From Delegation to Audit: A Systematic Review of Cryptographic Assurance in LLM Agents"
 version: "3.6.4"
-date-released: 2026-11-26
+date-released: 2026-12-02
 repository-code: "https://github.com/azureice10/agentic-crypto-slr"
-license:
-  - "CC-BY-4.0"
-  - "MIT"
+license: CC-BY-4.0
 authors:
-  - family-names: "Kabetta"
-    given-names: "Herman"
-    affiliation: "Politeknik Siber dan Sandi Negara, Bogor, Indonesia"
-    role: "Reviewer 1 (Cryptographic Primitives, Formal Evidence, RQ4 & Sensitivity Audit)"
-  - family-names: "Buana"
-    given-names: "I Komang Setia"
-    affiliation: "Politeknik Siber dan Sandi Negara, Bogor, Indonesia"
-    role: "Reviewer 2 (Architectural Boundaries, Maturity, RQ3 & Sensitivity Audit)"
   - family-names: "Hadiprakoso"
     given-names: "Raden Budiarto"
     orcid: "https://orcid.org/0000-0002-8069-8036"
     affiliation: "Politeknik Siber dan Sandi Negara, Bogor, Indonesia"
-    role: "Corresponding Author & Lead Adjudicator (Consensus Resolution & Final Sign-Off)"
+  - family-names: "Buana"
+    given-names: "I Komang Setia"
+    affiliation: "Politeknik Siber dan Sandi Negara, Bogor, Indonesia"
+  - family-names: "Kabetta"
+    given-names: "Herman"
+    affiliation: "Politeknik Siber dan Sandi Negara, Bogor, Indonesia"
+  - family-names: "Amiruddin"
+    given-names: "Amiruddin"
+    affiliation: "Politeknik Siber dan Sandi Negara, Bogor, Indonesia"
 keywords:
   - "Large Language Models"
   - "Agentic AI Security"
